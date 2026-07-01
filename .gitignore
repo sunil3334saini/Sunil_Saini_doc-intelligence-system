@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Env / secrets
+.env
+
+# Persisted corpus (uploaded docs + embeddings)
+data/
+
+# HF / model caches
+.cache/

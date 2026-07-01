@@ -1,0 +1,9 @@
+# Core runtime — installs fast, app boots immediately.
+# With only these, retrieval uses the built-in hashing embedder (no downloads).
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9
+pypdf>=4.0
+openai>=1.40          # used as a generic OpenAI-compatible client (Groq/Gemini/OpenRouter/Ollama)
+numpy>=1.26
+python-dotenv>=1.0
