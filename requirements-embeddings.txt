@@ -1,0 +1,5 @@
+# Recommended for accuracy: local semantic embeddings + cross-encoder reranker.
+# Pulls in torch/transformers (a few hundred MB). Downloads small models on
+# first use, then runs fully offline. Requires no API key.
+-r requirements.txt
+sentence-transformers>=3.0
